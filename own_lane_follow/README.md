@@ -26,9 +26,10 @@ line, red dot = lane centre the robot steers toward.
 4. View the detector: `rqt` -> Image View -> `/my_lane/debug`
 
 Defaults: speed 0.05 m/s, kp 1.5 (parameters `speed`, `kp`).
+Fastest clean setting: speed 0.14 m/s (lap about 46 s); fallback 0.12 m/s (lap about 52 s).
 
 ## Result
-One full lap of the track including the S curve (video: VIDEO_LINK).
+One full lap of the track including the S curve (video: https://drive.google.com/file/d/1A3OvRmJjrl7_Os-0-SHTa6iXcNYv5hPz/view?usp=sharing).
 
 ## Limits
 - Low speed (0.05 m/s); the thresholds are tuned to the lab lighting.
