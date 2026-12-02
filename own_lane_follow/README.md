@@ -29,7 +29,9 @@ Defaults: speed 0.05 m/s, kp 1.5 (parameters `speed`, `kp`).
 Fastest clean setting: speed 0.14 m/s (lap about 46 s); fallback 0.12 m/s (lap about 52 s).
 
 ## Result
-One full lap of the track including the S curve (video: https://drive.google.com/file/d/1A3OvRmJjrl7_Os-0-SHTa6iXcNYv5hPz/view?usp=sharing).
+One full lap of the track including the S curve. Robot (left) and detector view (right):
+- Baseline lap at 0.05 m/s, about 2 min: https://drive.google.com/file/d/1M1kje91CTkD2HMcKkweDm00R0RKXdPEr/view?usp=sharing
+- Fast lap at 0.14 m/s, 46 s: https://drive.google.com/file/d/1A3OvRmJjrl7_Os-0-SHTa6iXcNYv5hPz/view?usp=sharing
 
 ## Limits
 - Low speed (0.05 m/s); the thresholds are tuned to the lab lighting.
