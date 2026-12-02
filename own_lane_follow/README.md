@@ -33,6 +33,10 @@ One full lap of the track including the S curve. Robot (left) and detector view 
 - Baseline lap at 0.05 m/s, about 2 min: https://drive.google.com/file/d/1M1kje91CTkD2HMcKkweDm00R0RKXdPEr/view?usp=sharing
 - Fast lap at 0.14 m/s, 46 s: https://drive.google.com/file/d/1A3OvRmJjrl7_Os-0-SHTa6iXcNYv5hPz/view?usp=sharing
 
+![Robot on the S curve](images/s_curve.png)
+
+![Robot finishing the lap](images/finish.png)
+
 ## Limits
 - Low speed (0.05 m/s); the thresholds are tuned to the lab lighting.
 - Proportional control only: in tight curves the robot sits off-centre; in the tightest
