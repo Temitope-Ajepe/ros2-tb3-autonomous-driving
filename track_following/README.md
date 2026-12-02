@@ -20,7 +20,7 @@ line, red dot = lane centre the robot steers toward.
 ## Run (ROS_DOMAIN_ID=30)
 1. Bring up the robot and the camera (see `config/`), then the rectified image:
    `ros2 launch turtlebot3_autorace_camera intrinsic_camera_calibration.launch.py`
-2. `python3 own_lane_follow/lane_node.py --ros-args -p image_topic:=/camera/image_rect`
+2. `python3 track_following/lane_node.py --ros-args -p image_topic:=/camera/image_rect`
 3. Start: `ros2 param set /my_lane_node enabled true`
    Stop: `ros2 param set /my_lane_node enabled false` (or Ctrl+C)
 4. View the detector: `rqt` -> Image View -> `/my_lane/debug`
