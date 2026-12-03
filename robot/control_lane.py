@@ -61,6 +61,7 @@ class ControlLane(Node):
 
         # PD control related variables
         self.last_error = 0
+        self.last_center = 500
         self.MAX_VEL = 0.1
 
         # Avoidance mode related variables
@@ -80,6 +81,9 @@ class ControlLane(Node):
             return
 
         center = desired_center.data
+        if abs(center - self.last_center) > 150:
+            center = self.last_center
+        self.last_center = center
         error = center - 500
 
         Kp = 0.0035
@@ -89,7 +93,7 @@ class ControlLane(Node):
         self.last_error = error
 
         twist = Twist()
-        # Linear velocity: adjust speed based on error (maximum 0.05 limit)
+        # Linear velocity: adjust speed based on error (maximum 0.065 limit)
         twist.linear.x = min(self.MAX_VEL * (max(1 - abs(error) / 500, 0) ** 2.2), 0.065)
         twist.angular.z = -max(angular_z, -2.0) if angular_z < 0 else -min(angular_z, 2.0)
         self.pub_cmd_vel.publish(twist)
